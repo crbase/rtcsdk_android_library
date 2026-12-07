@@ -1,2 +1,2 @@
 install:
-  - mvn install:install-file -Dfile=RTCSDK_Android.aar -DgroupId=com.rtc -DartifactId=sdk -Dversion=4.9.1 -Dpackaging=aar -DgeneratePom=true
+  - mvn install:install-file -Dfile=RTCSDK_Android.aar -DgroupId=com.rtc -DartifactId=sdk -Dversion=4.9.2 -Dpackaging=aar -DgeneratePom=true
